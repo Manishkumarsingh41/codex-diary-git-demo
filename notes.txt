@@ -3,3 +3,4 @@ Git notes
 Working tree: files on disk
 Staging area: next commit snapshot
 Repository: committed history in .git
+Feature branch: build auth away from main
